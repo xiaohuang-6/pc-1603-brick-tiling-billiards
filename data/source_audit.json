@@ -1,0 +1,102 @@
+{
+  "cache_env_provided": true,
+  "checked_by_calculation": {
+    "all_pdfs_verified_when_cache_provided": true,
+    "all_sources_have_url": true
+  },
+  "schema": "dynamic_pdf_audit_v1",
+  "sources": [
+    {
+      "author_note": "Olga Paris-Romaskevich section pp. 9-12 (per upheld challenge #11359)",
+      "file": "2602.12896.pdf",
+      "id": "arXiv:2602.12896v1",
+      "local_pdf_bytes": 1786705,
+      "local_pdf_sha256": "78de7f8fde9e8b637898830678c80da6f8973516d59a8c60730b95d5129a16f0",
+      "local_pdf_verified": true,
+      "role": "card_source_and_Q1_item7",
+      "url": "https://arxiv.org/abs/2602.12896"
+    },
+    {
+      "author_note": "Hubert & Paris-Romaskevich (Exp. Math. 2022), Def. 5-6 pp. 10-11",
+      "file": "1804.00181.pdf",
+      "id": "arXiv:1804.00181v4",
+      "local_pdf_bytes": 3106199,
+      "local_pdf_sha256": "c76224e76db75e9f4c26e074739bf41961d1cfbf1923459461f08757ec069c71",
+      "local_pdf_verified": true,
+      "role": "card_source_Def5_Def6",
+      "url": "https://arxiv.org/abs/1804.00181"
+    },
+    {
+      "author_note": "Magali Jay (Mar 2026), Theorem A p. 3 and n*v convention p. 1",
+      "file": "2603.25654.pdf",
+      "id": "arXiv:2603.25654v1",
+      "local_pdf_bytes": 2217825,
+      "local_pdf_sha256": "334a07f14cea4fc2b1d6f86eaa06f32258c7469e73b837f87651f6d233576bfe",
+      "local_pdf_verified": true,
+      "role": "card_source_TheoremA",
+      "url": "https://arxiv.org/abs/2603.25654"
+    },
+    {
+      "author_note": "Magali Jay (IMRN 2025, doi:10.1093/imrn/rnaf314)",
+      "file": "2402.15765.pdf",
+      "id": "arXiv:2402.15765v1",
+      "local_pdf_bytes": 1359120,
+      "local_pdf_sha256": "ea9ca98dc3089276787eb5864448384611aae3dfb757adf3200449d7fd639927",
+      "local_pdf_verified": true,
+      "role": "literature_cyclic_ngon",
+      "url": "https://arxiv.org/abs/2402.15765"
+    },
+    {
+      "author_note": "Daly & Lander (Aug/Oct 2026)",
+      "file": "2608.28894.pdf",
+      "id": "arXiv:2608.28894v2",
+      "local_pdf_bytes": 14057624,
+      "local_pdf_sha256": "a1a7eb587b7065d33ddd8f2ffbd8490675c73f8bfb9d04e024c6d62f071c7b14",
+      "local_pdf_verified": true,
+      "role": "literature_2026_symplectic",
+      "url": "https://arxiv.org/abs/2608.28894"
+    },
+    {
+      "author_note": "Paris-Romaskevich (Trans. Moscow Math. Soc. 2021)",
+      "file": "2102.10201.pdf",
+      "id": "arXiv:2102.10201v1",
+      "local_pdf_bytes": 413197,
+      "local_pdf_sha256": "161c1049d86cfdf23cfc5de4756b81c8049ac519db336bd1a1fa0151c98fba1b",
+      "local_pdf_verified": true,
+      "role": "literature_dynnikov_helicoid",
+      "url": "https://arxiv.org/abs/2102.10201"
+    },
+    {
+      "author_note": "Conze & Marco (Feb 2013), Theorems 2.2-2.3 & Oren [23]",
+      "file": "1302.3075.pdf",
+      "id": "arXiv:1302.3075v1",
+      "local_pdf_bytes": 319587,
+      "local_pdf_sha256": "746480c059010d7ece98dc85ebf6cc7838eebdb092c189a3f6e43c0459eb7d7d",
+      "local_pdf_verified": true,
+      "role": "literature_step_cocycles",
+      "url": "https://arxiv.org/abs/1302.3075"
+    },
+    {
+      "author_note": "Aaronson, Bromberg & Chandgotia (2017/2018)",
+      "file": "1703.09003.pdf",
+      "id": "arXiv:1703.09003v2",
+      "local_pdf_bytes": 461924,
+      "local_pdf_sha256": "0b8ad292b8e78b7fb2f88e31a18bbb38cdba9a75de919d197ef4cb00c07c87be",
+      "local_pdf_verified": true,
+      "role": "literature_rational_step_cocycles",
+      "url": "https://arxiv.org/abs/1703.09003"
+    },
+    {
+      "author_note": "Grepstad & Lev (2014), cited by #9582",
+      "file": "1404.0165.pdf",
+      "id": "arXiv:1404.0165v2",
+      "local_pdf_bytes": 499575,
+      "local_pdf_sha256": "1b2ea78d254742ebb8b56eeded78fecc09f75308882881b9af98f6a9fac632c4",
+      "local_pdf_verified": true,
+      "role": "literature_bounded_remainder",
+      "url": "https://arxiv.org/abs/1404.0165"
+    }
+  ],
+  "total_sources": 9,
+  "verified_pdf_count": 9
+}

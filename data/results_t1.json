@@ -1,0 +1,80 @@
+{
+  "checked_by_calculation": {
+    "arb_80dps_sum_err_lt_1e75": true,
+    "coboundary_three_branches_exact": true,
+    "lambda_star_sign_change_and_concave": true,
+    "mpmath_cross_check_lt_1e70": true,
+    "sympy_integrals_exact": true
+  },
+  "coboundary_and_return_time": {
+    "branches_verified": [
+      0,
+      1,
+      -1
+    ],
+    "mean_f_theta_gt_half": 0,
+    "mean_f_theta_lt_half": 0,
+    "mean_tau_over_sqrt_1_plus_m2": 2,
+    "sawtooth_max_half_width_over_m": 1.0,
+    "sawtooth_min_half_width_over_m": 0.5,
+    "x2_minus_x0_verified": true
+  },
+  "rectangular_rescaling": {
+    "closed_form": "(lambda/pi)*log(1 + lambda^(-2))",
+    "d2_mu2b_at_star_ub": -0.5963164371441239,
+    "lambda_samples": [
+      {
+        "lambda": 0.25,
+        "mp_quad_err": 7.906648457422892e-82,
+        "mu2b": "[0.2254599542702327753024 +/- 3.70e-23]",
+        "sym_vs_closed_err_ub": 1.6869369004387889e-81
+      },
+      {
+        "lambda": 0.5,
+        "mp_quad_err": 5.271098971615262e-82,
+        "mu2b": "[0.2561499993633880737382 +/- 3.46e-23]",
+        "sym_vs_closed_err_ub": 2.1552327631935277e-81
+      },
+      {
+        "lambda": 1.0,
+        "mp_quad_err": 0.0,
+        "mu2b": "[0.2206356001526515933965 +/- 4.36e-23]",
+        "sym_vs_closed_err_ub": 1.1092670243684325e-81
+      },
+      {
+        "lambda": 1.5,
+        "mp_quad_err": 2.635549485807631e-82,
+        "mu2b": "[0.1755756493629738250669 +/- 1.45e-23]",
+        "sym_vs_closed_err_ub": 1.1107813756296954e-81
+      },
+      {
+        "lambda": 2.0,
+        "mp_quad_err": 2.635549485807631e-82,
+        "mu2b": "[0.1420575968429459213668 +/- 3.63e-23]",
+        "sym_vs_closed_err_ub": 1.0362880000767233e-81
+      },
+      {
+        "lambda": 3.0,
+        "mp_quad_err": 2.635549485807631e-82,
+        "mu2b": "[0.1006118812419245546335 +/- 3.46e-23]",
+        "sym_vs_closed_err_ub": 3.866586877946568e-81
+      }
+    ],
+    "lambda_star_arb": "[0.50497621222783877364406161920431993 +/- 2.32e-38]",
+    "lambda_star_radius": 7.305743184712576e-79,
+    "mpmath_root_diff": 1.29286856701423e-79,
+    "mu2b_max_arb": "[0.25615744346418035854418502061887250 +/- 4.83e-36]"
+  },
+  "status": "proved",
+  "theorem": "T1_measure_decomposition_and_rescaling",
+  "unit_brick": {
+    "mp_quad_err": 2.635549485807631e-82,
+    "mu_1_arb": "0.500000000000000000000000000000",
+    "mu_1_steep_exact": "1/2",
+    "mu_2a_arb": "[0.279364399847348406603543567882 +/- 2.32e-33]",
+    "mu_2a_corridor_exact": "(pi - log(4))/(2*pi)",
+    "mu_2b_arb": "[0.220635600152651593396456432118 +/- 2.33e-33]",
+    "mu_2b_crossing_exact": "log(2)/pi",
+    "sum_error_ub": 4.069820731844896e-81
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "checked_by_calculation": {
+    "brick_measure_split_positive": true,
+    "issue_9582_speed_positive_lt_1": true,
+    "rational_1_all_closed_or_pm2_or_corridor": true,
+    "rational_2b_all_periodic_or_drift_div_2q": true
+  },
+  "contrast_with_issue_9582": {
+    "brick_irrational_2b_asymptotic_velocity": [
+      0,
+      0
+    ],
+    "brick_irrational_2b_closure_has_interior": true,
+    "brick_irrational_mu_ergodic_strip": "[0.220635600152651593396456 +/- 4.33e-25]",
+    "brick_irrational_mu_periodic_or_drift": "[0.779364399847348406603544 +/- 4.33e-25]",
+    "issue_9582_closure_has_interior": false,
+    "issue_9582_delta": "1/20",
+    "issue_9582_sample_m": "3/5",
+    "issue_9582_speed_exact": "24/31",
+    "issue_9582_tau_arb": "[3.01265847900340524328498 +/- 1.02e-24]",
+    "issue_9582_vx_arb": "[0.663865490874227757594780 +/- 2.14e-25]"
+  },
+  "rational_brick_1": {
+    "closed_count": 52,
+    "glide_fixed_pm1_prim_pm2_count": 6,
+    "horizontal_corridor_count": 5,
+    "vertex_skipped_count": 9,
+    "vertical_drift_pm2_count": 117
+  },
+  "rational_brick_2b": {
+    "all_periods_divide_2q": true,
+    "closed_count": 82,
+    "drift_count": 50,
+    "max_period": 11,
+    "samples": [
+      {
+        "dk": 1,
+        "kind": "drift",
+        "period": 1,
+        "theta": "1/2",
+        "u0": "1/7"
+      },
+      {
+        "dk": 0,
+        "kind": "closed",
+        "period": 3,
+        "theta": "1/3",
+        "u0": "1/9"
+      },
+      {
+        "dk": 0,
+        "kind": "closed",
+        "period": 3,
+        "theta": "2/3",
+        "u0": "1/9"
+      },
+      {
+        "dk": 1,
+        "kind": "drift",
+        "period": 2,
+        "theta": "1/4",
+        "u0": "1/11"
+      },
+      {
+        "dk": 1,
+        "kind": "drift",
+        "period": 2,
+        "theta": "3/4",
+        "u0": "1/11"
+      }
+    ]
+  },
+  "source_audit_sha256": "aab86af26ed07599cf981c9382111fc8abda4121b3d9c8178593d01d66541b72",
+  "status": "proved",
+  "theorem": "T2b_rational_periodicity_and_T5_contrast_with_9582"
+}

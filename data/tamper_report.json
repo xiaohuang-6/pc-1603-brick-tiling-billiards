@@ -1,0 +1,148 @@
+{
+  "all_rejected": true,
+  "cases": [
+    {
+      "name": "opt_dash_O::verify_all.py",
+      "rejected": true
+    },
+    {
+      "name": "opt_dash_O::prove_t1_measure_and_rescaling.py",
+      "rejected": true
+    },
+    {
+      "name": "opt_dash_O::prove_t2_steep_involution.py",
+      "rejected": true
+    },
+    {
+      "name": "opt_dash_O::prove_t3_ergodicity_three_gap.py",
+      "rejected": true
+    },
+    {
+      "name": "opt_dash_O::prove_t4_rational_and_contrast.py",
+      "rejected": true
+    },
+    {
+      "name": "opt_dash_O::tamper_tests.py",
+      "rejected": true
+    },
+    {
+      "name": "opt_env_PYTHONOPTIMIZE_1::verify_all.py",
+      "rejected": true
+    },
+    {
+      "name": "opt_env_PYTHONOPTIMIZE_2::prove_t3",
+      "rejected": true
+    },
+    {
+      "name": "missing_results_t1",
+      "rejected": true
+    },
+    {
+      "name": "missing_results_t2",
+      "rejected": true
+    },
+    {
+      "name": "missing_results_t3",
+      "rejected": true
+    },
+    {
+      "name": "missing_results_cpp",
+      "rejected": true
+    },
+    {
+      "name": "flip_t1_sympy",
+      "rejected": true
+    },
+    {
+      "name": "flip_t1_arb_sum",
+      "rejected": true
+    },
+    {
+      "name": "flip_t1_lam_star",
+      "rejected": true
+    },
+    {
+      "name": "flip_t2_conj",
+      "rejected": true
+    },
+    {
+      "name": "flip_t2_phys",
+      "rejected": true
+    },
+    {
+      "name": "flip_t3_three_gap",
+      "rejected": true
+    },
+    {
+      "name": "flip_t3_ratio",
+      "rejected": true
+    },
+    {
+      "name": "flip_cpp_steep",
+      "rejected": true
+    },
+    {
+      "name": "tamper_mu2b_arb_drift",
+      "rejected": true
+    },
+    {
+      "name": "tamper_mu2b_cpp_drift",
+      "rejected": true
+    },
+    {
+      "name": "tamper_lambda_star_arb",
+      "rejected": true
+    },
+    {
+      "name": "tamper_lambda_star_cpp",
+      "rejected": true
+    },
+    {
+      "name": "tamper_mu2b_max_arb",
+      "rejected": true
+    },
+    {
+      "name": "tamper_mu2b_max_cpp",
+      "rejected": true
+    },
+    {
+      "name": "drop_cbc_t3",
+      "rejected": true
+    },
+    {
+      "name": "drop_cbc_t4",
+      "rejected": true
+    },
+    {
+      "name": "string_bool_t3",
+      "rejected": true
+    },
+    {
+      "name": "string_bool_source_audit",
+      "rejected": true
+    },
+    {
+      "name": "inject_pyc_file",
+      "rejected": true
+    },
+    {
+      "name": "corrupt_json_t4",
+      "rejected": true
+    },
+    {
+      "name": "empty_cbc_t1",
+      "rejected": true
+    },
+    {
+      "name": "missing_source_audit",
+      "rejected": true
+    },
+    {
+      "name": "int_1_not_bool_t2",
+      "rejected": true
+    }
+  ],
+  "rejected": 35,
+  "schema": "pc1603_tamper_report_v1",
+  "total": 35
+}

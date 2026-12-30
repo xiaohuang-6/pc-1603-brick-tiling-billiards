@@ -1,0 +1,54 @@
+{
+  "tool": "cross_check_cpp17",
+  "gl64_quadrature": {
+    "mu_2b_gl64": 0.220635600152651601,
+    "mu_2b_err": 1.35525271560688054e-20,
+    "mu_2a_err": 5.42101086242752217e-20,
+    "lambda_star": 0.504976212227838728,
+    "mu_2b_max_gl64": 0.256157443464180345,
+    "mu_2b_max_err": 5.42101086242752217e-20
+  },
+  "monte_carlo_phase_space": {
+    "samples": 500000,
+    "f_1": 0.500290000000000012,
+    "f_2a": 0.279805999999999999,
+    "f_2b": 0.219903999999999988,
+    "max_abs_err": 0.00073160015265161249
+  },
+  "steep_physical_stress": {
+    "total": 600,
+    "ok": 600,
+    "closed": 255,
+    "drift_plus2": 177,
+    "drift_minus2": 168,
+    "max_dx_abs": 1.68051336735253187e-18
+  },
+  "skew_2b_long_runs": [
+    {"name": "phi_inv", "N": 2000000, "k_min": -5, "k_max": 14, "k_final": 6, "visits_k0": 64592, "bins_hit_at_k0": 50, "mean_tau_over_speed": 1.99999981871413213, "drift_x_over_N": 2.97749978969641424e-06},
+    {"name": "1_minus_phi_inv", "N": 2000000, "k_min": -13, "k_max": 7, "k_final": -2, "visits_k0": 159241, "bins_hit_at_k0": 50, "mean_tau_over_speed": 2.00000018128586809, "drift_x_over_N": -9.7749978969641433e-07},
+    {"name": "sqrt2_m1", "N": 2000000, "k_min": -12, "k_max": 5, "k_final": -6, "visits_k0": 136321, "bins_hit_at_k0": 50, "mean_tau_over_speed": 2.00000036435607997, "drift_x_over_N": -2.87525380990247239e-06},
+    {"name": "sqrt3_m1", "N": 2000000, "k_min": -12, "k_max": 9, "k_final": -1, "visits_k0": 249367, "bins_hit_at_k0": 50, "mean_tau_over_speed": 2.00000059678916475, "drift_x_over_N": -3.84862245412852551e-07},
+    {"name": "pi_m3", "N": 2000000, "k_min": -5, "k_max": 3, "k_final": -1, "visits_k0": 438829, "bins_hit_at_k0": 50, "mean_tau_over_speed": 2.00000496127148386, "drift_x_over_N": -6.92820413522974336e-07},
+    {"name": "e_m2", "N": 2000000, "k_min": -5, "k_max": 5, "k_final": 3, "visits_k0": 498414, "bins_hit_at_k0": 50, "mean_tau_over_speed": 1.99999929503466523, "drift_x_over_N": 1.65691809047085624e-06}
+  ],
+  "three_gap_large_q": [
+    {"name": "phi_inv_q377", "type": "I", "p": 233, "q": 377, "q_prev": 233, "ok": true, "min_ratio": 0.309016994374945286, "zero_len": 0.00118624128964223141, "balance_abs": 5.24753851482984146e-17},
+    {"name": "phi_inv_q1597", "type": "I", "p": 987, "q": 1597, "q_prev": 987, "ok": true, "min_ratio": 0.309016994374885334, "zero_len": 0.000280033582072569676, "balance_abs": 1.97324795392361807e-16},
+    {"name": "sqrt2_m1_q408", "type": "I", "p": 169, "q": 408, "q_prev": 169, "ok": true, "min_ratio": 0.353553390593268846, "zero_len": 0.000866551777220100905, "balance_abs": 1.04083408558608426e-17},
+    {"name": "sqrt3_m1_q209", "type": "I", "p": 153, "q": 209, "q_prev": 153, "ok": true, "min_ratio": 0.366025403784438264, "zero_len": 0.00138121810464564287, "balance_abs": 2.84060969191202162e-17},
+    {"name": "sqrt3_m1_q780", "type": "I", "p": 571, "q": 780, "q_prev": 571, "ok": true, "min_ratio": 0.366025403784432934, "zero_len": 0.000370096275710996014, "balance_abs": 2.71050543121376109e-17},
+    {"name": "only_type_II_q5", "type": "II", "p": 3, "q": 5, "q_prev": 2, "ok": true, "min_ratio": 0.292893218813452483, "zero_len": 0.0710678118654752417, "balance_abs": 1.08420217248550443e-19},
+    {"name": "only_type_II_q29", "type": "II", "p": 17, "q": 29, "q_prev": 12, "ok": true, "min_ratio": 0.292893218813452427, "zero_len": 0.0121933088197564155, "balance_abs": 3.2526065174565133e-19},
+    {"name": "only_type_II_q169", "type": "II", "p": 99, "q": 169, "q_prev": 70, "ok": true, "min_ratio": 0.292893218813451373, "zero_len": 0.00209204105306325105, "balance_abs": 1.07336015076064939e-17},
+    {"name": "only_type_II_q985", "type": "II", "p": 577, "q": 985, "q_prev": 408, "ok": true, "min_ratio": 0.292893218813412459, "zero_len": 0.000358937498623090878, "balance_abs": 6.62447527388643209e-17}
+  ],
+  "checked_by_calculation": {
+    "gl64_err_lt_1e15": true,
+    "mc_500k_within_3e3": true,
+    "steep_600_all_zero_dx": true,
+    "skew_all_unbounded_both_sides": true,
+    "skew_all_50_bins_hit_at_k0": true,
+    "skew_tau_and_drift_converged": true,
+    "three_gap_large_q_all_passed": true
+  }
+}
